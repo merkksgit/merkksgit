@@ -43,6 +43,20 @@ I build CLI tools, terminal workflows, and web apps — with an interest in home
       </a>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="100px">
+      <a href="https://logotarra.fi">
+        <img src="images/logotarra.svg" alt="Logotarra" width="80">
+      </a>
+    </td>
+    <td>
+      <h3><a href="https://logotarra.fi">Logotarra</a></h3>
+      <p>A Finnish online shop for custom die-cut stickers. Upload your own logo or image, pick the shape, size, and quantity in the editor, and get PVC-free stickers printed in Finland and delivered in 3-5 working days.</p>
+      <a href="https://logotarra.fi">
+        <img src="https://img.shields.io/badge/Visit-logotarra.fi-f97316?style=for-the-badge" alt="Logotarra">
+      </a>
+    </td>
+  </tr>
 </table>
 
 ## CLI Tools & Projects
